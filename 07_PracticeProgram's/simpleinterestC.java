@@ -1,17 +1,19 @@
+// Write a program to input principal, time, and rate (P, T, R)
+//  from the user and find Simple Interest.
 import java.util.Scanner;
 public class simpleinterestC {
     public static void main()
     {
         //formula SI=(P*R*T)/100
         Scanner sc = new Scanner(System.in);
-        int R, T;
-        double SI, P;
+        int T;
+        double SI, P, R;
 
         System.out.print("Enter Principal amount =");
         P = sc.nextDouble();
 
         System.out.print("Enter Rate of interest =");
-        R = sc.nextInt();
+        R = sc.nextDouble();
 
         System.out.print("Enter Loan Time =");
         T = sc.nextInt();
