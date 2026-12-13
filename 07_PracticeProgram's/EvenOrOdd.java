@@ -15,6 +15,6 @@ public class EvenOrOdd {
         {
             System.out.println("Given Number is Odd");
         }
-
+        sc.close();
     }
 }
