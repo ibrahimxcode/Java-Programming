@@ -18,7 +18,7 @@ public class Easy {
             // check whether both string have same context rather then useing == becuase it only check size;
             {
                 System.out.println("Access Granted !");
-                System.out.println("Weclom Back Sir/Ma'am");
+                System.out.printf("Weclom Back %s", UN);
             }
             else
             {
